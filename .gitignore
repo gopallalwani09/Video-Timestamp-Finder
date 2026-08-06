@@ -1,6 +1,5 @@
 .env
 node_modules
-class-subtitle
 qdrant_storage
 
 
