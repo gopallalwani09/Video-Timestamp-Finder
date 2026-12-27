@@ -16,6 +16,7 @@ async function run() {
         console.log("====================================");
         console.log(answer);
     } catch (error) {
+        console.logg('There was some error')
         console.error("Failed to run the RAG pipeline:", error);
     }
 }
